@@ -3,7 +3,7 @@ Column names are sometimes double-quoted as advised [here](https://stackoverflow
 Some are public info, others should be kept private to protect moderators.
 
 ### Approximate Backlog
-**Public**  
+**<span style="color: green">Public</span>**  
 Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
 ```
 select count(*)  
@@ -17,14 +17,14 @@ where (x.action <> 'tools.ozone.moderation.defs#modEventResolveAppeal' AND
 ```
 
 ### Action Summary
-**Public**  
+**<span style="color: green">Public</span>**  
 Count of each action performed  
 ```
 select count(*), action from moderation_event group by action;
 ```
 
 ### Moderators
-**Private**  
+**<span style="color: red">Private</span>**  
 DIDs of each moderator who 'resolved' a moderation workflow
 ```
 select distinct "createdBy" from moderation_event where
