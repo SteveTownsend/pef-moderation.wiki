@@ -3,16 +3,9 @@ Column names are sometimes double-quoted as advised [here](https://stackoverflow
 Some are ${\color{green}public}$ info, others should be kept ${\color{red}private}$ to protect moderators.
 
 ### ${\color{green}Approximate}$ ${\color{green}Backlog}$
-Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
+Any item _Open for Review_  
 ```
-select count(*)  
-from (  
-  select distinct on ("subjectCid") *  
-  from moderation_event  
-  order by "subjectCid", "createdAt" desc  
-)  x  
-where (x.action <> 'tools.ozone.moderation.defs#modEventResolveAppeal' AND  
-  x.action <> 'tools.ozone.moderation.defs#modEventAcknowledge');
+select count(*) from moderation_subject_status where "reviewState"='tools.ozone.moderation.defs#reviewOpen';
 ```
 
 ### ${\color{green}Action}$ ${\color{green}Summary}$
