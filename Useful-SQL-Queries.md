@@ -19,3 +19,10 @@ Count of each action performed
 ```
 select count(*), action from moderation_event group by action;
 ```
+
+### Moderators
+DIDs of each moderator who 'resolved' a moderation workflow
+```
+select distinct "createdBy" from moderation_event where (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
+  action = 'tools.ozone.moderation.defs#modEventAcknowledge');
+```
