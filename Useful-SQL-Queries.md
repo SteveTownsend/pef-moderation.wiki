@@ -1,3 +1,4 @@
+This assumes [vanilla Ozone postgres schema](https://github.com/bluesky-social/atproto/tree/main/packages/ozone/src/db/schema).  
 Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).
 
 ### Approximate Backlog
