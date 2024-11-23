@@ -1,0 +1,14 @@
+### Approximate Backlog
+Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_
+`select count(*)
+from (
+  select distinct on ("subjectCid") *
+  from moderation_event
+  order by "subjectCid", "createdAt" desc
+)  x
+where (x.action <> 'tools.ozone.moderation.defs#modEventResolveAppeal' AND 
+  x.action <> 'tools.ozone.moderation.defs#modEventAcknowledge');`
+
+### Action Summary
+Count of each action performed
+`select count(*), action from moderation_event group by action;`
