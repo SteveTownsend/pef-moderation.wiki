@@ -14,13 +14,23 @@ Count of each action performed
 select count(*), action from moderation_event group by action;
 ```
 
-### ${\color{green}Most}$ ${\color{green}reported}$
+### ${\color{red}Most}$ ${\color{red}reported}$
 Accounts with most reports
 ```
 SELECT "subjectDid", count(*) as reports FROM moderation_event
   WHERE action = 'tools.ozone.moderation.defs#modEventReport'
   GROUP BY "subjectDid"
   ORDER BY reports DESC;
+```
+
+### ${\color{red}Most}$ ${\color{red}reports}$ ${\color{red}unprocessed}$
+Accounts with most outstanding reports
+```
+select "did", count(*) as pending from moderation_subject_status
+  where "recordPath" != '' AND
+  "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated')
+  GROUP BY "did"
+  ORDER BY pending DESC;
 ```
 
 ### ${\color{red}Moderators}$
