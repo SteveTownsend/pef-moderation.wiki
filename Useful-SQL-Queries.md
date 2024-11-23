@@ -1,7 +1,9 @@
 This assumes [vanilla Ozone postgres schema](https://github.com/bluesky-social/atproto/tree/main/packages/ozone/src/db/schema).  
 Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).
+Some are public info, others should be kept private to protect moderators.
 
 ### Approximate Backlog
+**Public**
 Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
 ```
 select count(*)  
@@ -15,12 +17,14 @@ where (x.action <> 'tools.ozone.moderation.defs#modEventResolveAppeal' AND
 ```
 
 ### Action Summary
+**Public**
 Count of each action performed  
 ```
 select count(*), action from moderation_event group by action;
 ```
 
 ### Moderators
+**Private**
 DIDs of each moderator who 'resolved' a moderation workflow
 ```
 select distinct "createdBy" from moderation_event where
