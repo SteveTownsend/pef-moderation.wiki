@@ -3,8 +3,9 @@ Column names are sometimes double-quoted as advised [here](https://stackoverflow
 Some are public info, others should be kept private to protect moderators.
 
 ### Approximate Backlog
-<span style="color: green">**Public**</span>  
-**$${\color{green}Public}$$**  
+**
+${\color{green}Public}$
+**  
 Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
 ```
 select count(*)  
