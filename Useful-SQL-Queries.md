@@ -1,5 +1,5 @@
 This assumes [vanilla Ozone postgres schema](https://github.com/bluesky-social/atproto/tree/main/packages/ozone/src/db/schema).  
-Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).
+Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).  
 Some are ${\color{green}public}$ info, others should be kept ${\color{red}private}$ to protect moderators.
 
 ### ${\color{green}Approximate}$ ${\color{green}Backlog}$
@@ -22,7 +22,7 @@ select count(*), action from moderation_event group by action;
 ```
 
 ### ${\color{red}Moderators}$
-DIDs of each moderator who 'resolved' a moderation workflow
+DID of each moderator who 'resolved' a moderation workflow
 ```
 select distinct "createdBy" from moderation_event where
  (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
