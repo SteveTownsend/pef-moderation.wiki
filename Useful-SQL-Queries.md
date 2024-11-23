@@ -33,6 +33,15 @@ select "did", count(*) as pending from moderation_subject_status
   ORDER BY pending DESC;
 ```
 
+### ${\color{red}Account}$ ${\color{red}reports}$ ${\color{red}unprocessed}$
+Outstanding reports for one account
+```
+select * from moderation_subject_status
+  where "recordPath" != '' AND
+  "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated') AND
+  did = '{DID_GOES_HERE}';
+```
+
 ### ${\color{red}Moderators}$
 DID of each moderator who 'resolved' a moderation workflow
 ```
