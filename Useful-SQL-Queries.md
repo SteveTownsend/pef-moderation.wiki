@@ -21,7 +21,7 @@ Count of each action performed
 select count(*), action from moderation_event group by action;
 ```
 
-### ${\color{green}Action}$ ${\color{green}Most reported}$
+### ${\color{green}Most}$ ${\color{green}reported}$
 Accounts with most reports
 ```
 SELECT "subjectDid", count(*) as reports FROM moderation_event
