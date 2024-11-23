@@ -1,3 +1,5 @@
+Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).
+
 ### Approximate Backlog
 Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
 ```
