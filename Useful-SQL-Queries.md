@@ -2,7 +2,7 @@ This assumes [vanilla Ozone postgres schema](https://github.com/bluesky-social/a
 Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).
 Some are ${\color{green}public}$ info, others should be kept ${\color{red}private}$ to protect moderators.
 
-### ${\color{green}Approximate Backlog}$
+### ${\color{green}Approximate  Backlog}$
 Any target that is not most recently showing as _Acknowledge_ or _ResolveAppeal_  
 ```
 select count(*)  
@@ -15,7 +15,7 @@ where (x.action <> 'tools.ozone.moderation.defs#modEventResolveAppeal' AND
   x.action <> 'tools.ozone.moderation.defs#modEventAcknowledge');
 ```
 
-### ${\color{green}Action Summary}$
+### ${\color{green}Action  Summary}$
 Count of each action performed  
 ```
 select count(*), action from moderation_event group by action;
