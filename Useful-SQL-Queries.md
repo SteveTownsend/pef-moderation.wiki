@@ -26,8 +26,7 @@ SELECT "did", count(*) as reports FROM moderation_subject_status
 Accounts with most outstanding reports
 ```
 select "did", count(*) as pending from moderation_subject_status
-  where "recordPath" != '' AND
-  "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated')
+  where "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated')
   GROUP BY "did"
   ORDER BY pending DESC;
 ```
