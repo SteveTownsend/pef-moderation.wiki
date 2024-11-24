@@ -2,10 +2,16 @@ This assumes [vanilla Ozone postgres schema](https://github.com/bluesky-social/a
 Column names are sometimes double-quoted as advised [here](https://stackoverflow.com/a/37912301/210102).  
 Some are ${\color{green}public}$ info, others should be kept ${\color{red}private}$ to protect moderators.
 
-### ${\color{green}Approximate}$ ${\color{green}Backlog}$
+### ${\color{green}Review}$ ${\color{green}Backlog}$
 Any item _Open for Review_  
 ```
 select count(*) from moderation_subject_status where "reviewState"='tools.ozone.moderation.defs#reviewOpen';
+```
+
+### ${\color{green}Escalation}$ ${\color{green}Backlog}$
+Any item _Escalated but Unreviewed_  
+```
+select count(*) from moderation_subject_status where "reviewState"='tools.ozone.moderation.defs#reviewEscalated';
 ```
 
 ### ${\color{green}Action}$ ${\color{green}Summary}$
