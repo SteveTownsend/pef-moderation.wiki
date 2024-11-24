@@ -14,6 +14,12 @@ Any item _Escalated but Unreviewed_
 select count(*) from moderation_subject_status where "reviewState"='tools.ozone.moderation.defs#reviewEscalated';
 ```
 
+### ${\color{green}Completed}$
+Completed items  
+```
+select count(*) from moderation_subject_status
+  where "reviewState" not in ('tools.ozone.moderation.defs#reviewEscalated', 'tools.ozone.moderation.defs#reviewOpen');
+```
 ### ${\color{green}Action}$ ${\color{green}Summary}$
 Count of each action performed  
 ```
