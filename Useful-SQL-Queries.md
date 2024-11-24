@@ -17,9 +17,8 @@ select count(*), action from moderation_event group by action;
 ### ${\color{red}Most}$ ${\color{red}reported}$
 Accounts with most reports
 ```
-SELECT "subjectDid", count(*) as reports FROM moderation_event
-  WHERE action = 'tools.ozone.moderation.defs#modEventReport'
-  GROUP BY "subjectDid"
+SELECT "did", count(*) as reports FROM moderation_subject_status
+  GROUP BY "did"
   ORDER BY reports DESC;
 ```
 
@@ -37,8 +36,7 @@ select "did", count(*) as pending from moderation_subject_status
 Outstanding reports for one account
 ```
 select * from moderation_subject_status
-  where "recordPath" != '' AND
-  "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated') AND
+  where "reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated') AND
   did = '{DID_GOES_HERE}';
 ```
 
