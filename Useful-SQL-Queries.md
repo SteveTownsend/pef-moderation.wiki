@@ -58,3 +58,11 @@ select distinct "createdBy" from moderation_event where
  (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
   action = 'tools.ozone.moderation.defs#modEventAcknowledge');
 ```
+
+### ${\color{red}Moderator actions}$
+Count of aActions by each moderator who 'resolved' a moderation workflow
+```
+select count(*), "createdBy" from moderation_event where
+ (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
+  action = 'tools.ozone.moderation.defs#modEventAcknowledge') GROUP BY "createdBy";
+```
