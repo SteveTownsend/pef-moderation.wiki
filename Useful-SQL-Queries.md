@@ -60,9 +60,19 @@ select distinct "createdBy" from moderation_event where
 ```
 
 ### ${\color{red}Moderator}$ ${\color{red}actions}$
-Count of aActions by each moderator who 'resolved' a moderation workflow
+Count of Actions by each moderator who 'resolved' a moderation workflow
 ```
 select count(*), "createdBy" from moderation_event where
  (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
   action = 'tools.ozone.moderation.defs#modEventAcknowledge') GROUP BY "createdBy";
+```
+
+### ${\color{red}Moderator}$ ${\color{red}actions}$ ${\color{red}by}$ ${\color{red}day}$
+Count of Actions by each moderator who 'resolved' a moderation workflow, per day
+```
+select count(*), "createdBy", DATE_TRUNC('day', cast("createdAt" as timestamp)) from moderation_event where
+ (action = 'tools.ozone.moderation.defs#modEventResolveAppeal' OR 
+  action = 'tools.ozone.moderation.defs#modEventAcknowledge') 
+  GROUP BY "createdBy", DATE_TRUNC('day', CAST("createdAt" as timestamp))
+  ORDER BY "createdBy", DATE_TRUNC('day', CAST("createdAt" as timestamp));
 ```
