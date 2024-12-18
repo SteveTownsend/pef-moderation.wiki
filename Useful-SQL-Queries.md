@@ -81,7 +81,7 @@ select count(*), "createdBy", DATE_TRUNC('day', cast("createdAt" as timestamp)) 
 Count of Reports per day
 ```
 select count(*), DATE_TRUNC('day', cast("createdAt" as timestamp)) from moderation_event where
- action = 'tools.ozone.moderation.defs#modEventResolveReport'
+ action = 'tools.ozone.moderation.defs#modEventReport'
  GROUP BY DATE_TRUNC('day', CAST("createdAt" as timestamp))
  ORDER BY DATE_TRUNC('day', CAST("createdAt" as timestamp));
 ```
