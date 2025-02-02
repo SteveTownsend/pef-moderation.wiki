@@ -1,1 +1,1 @@
-Welcome to the nafo-forum-moderation wiki!
+Welcome to the pef-forum-moderation wiki!
