@@ -1,1 +1,1 @@
-Welcome to the pef-forum-moderation wiki!
+Welcome to the pef-moderation wiki!
