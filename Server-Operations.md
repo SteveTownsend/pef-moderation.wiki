@@ -17,3 +17,5 @@ https://www.howtoforge.com/linux_rdiff_backup
 https://filezilla-project.org/  
 ### Manageability  
 https://ubuntu.com/landscape/docs  
+### Prerequisites
+Docker : https://docs.docker.com/engine/install/ubuntu/  
