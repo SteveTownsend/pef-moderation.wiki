@@ -1,6 +1,6 @@
 ### Operating System
 Ubuntu 24.04 installed via USB key on new servers  
-Ubuntu Pro Free Tier
+Ubuntu Pro Free Tier - register during installation
 ### Access Control
 Strong interctive login password, stored in external password manager  
 Add user to sudoers (no password)  
