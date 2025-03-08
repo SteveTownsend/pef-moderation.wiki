@@ -15,3 +15,5 @@ https://cloud.google.com/storage/docs/cloud-storage-fuse/mount-bucket#persistent
 https://www.howtoforge.com/linux_rdiff_backup
 ### File Transfer
 https://filezilla-project.org/  
+### Manageability  
+https://ubuntu.com/landscape/docs  
