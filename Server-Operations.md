@@ -3,7 +3,7 @@ Ubuntu 24.04 installed via USB key on new servers
 https://documentation.ubuntu.com/server/tutorial/basic-installation/index.html    
 Ubuntu Pro Free Tier - register during installation
 ### Access Control
-Strong interctive login password, stored in external password manager  
+Strong interactive login password, stored in external password manager  
 Add user to sudoers (no password)  
 https://askubuntu.com/questions/334318/sudoers-file-enable-nopasswd-for-user-all-commands    
 SSH from Windows 11 desktop using public/private keys  
