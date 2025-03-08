@@ -1,5 +1,6 @@
 ### Operating System
 Ubuntu 24.04 installed via USB key on new servers  
+https://documentation.ubuntu.com/server/tutorial/basic-installation/index.html    
 Ubuntu Pro Free Tier - register during installation
 ### Access Control
 Strong interctive login password, stored in external password manager  
