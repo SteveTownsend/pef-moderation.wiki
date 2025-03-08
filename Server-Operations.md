@@ -1,6 +1,12 @@
+### Operating System
 Ubuntu 24.04 installed via USB key on new servers  
-Ubuntu Pro Free Tier  
+Ubuntu Pro Free Tier
+### Access Control
+Strong interctive login password, stored in external password manager  
+Add user to sudoers (no password)  
+https://askubuntu.com/questions/334318/sudoers-file-enable-nopasswd-for-user-all-commands    
 SSH from Windows 11 desktop using public/private keys  
+https://www.linuxbabe.com/linux-server/ssh-windows  
 ### Backups
 Scheduled, incremental, compressed, to GCS  
 https://cloud.google.com/storage/docs/cloud-storage-fuse/quickstart-mount-bucket  
