@@ -85,3 +85,18 @@ select count(*), DATE_TRUNC('day', cast("createdAt" as timestamp)) from moderati
  GROUP BY DATE_TRUNC('day', CAST("createdAt" as timestamp))
  ORDER BY DATE_TRUNC('day', CAST("createdAt" as timestamp));
 ```
+
+### ${\color{red}Labels}$ ${\color{red}on}$ ${\color{red}Accounts}$
+List of accounts with a particular label.
+Add `like` clause to find any match for a single label
+```
+select
+	distinct("subjectDid")
+from
+	moderation_event me
+where
+	"action" = 'tools.ozone.moderation.defs#modEventLabel'
+	and "subjectUri" is null
+	and "createLabelVals" = 'misinformation'
+	and "comment" is null;
+```
