@@ -101,3 +101,15 @@ where
 	and "createLabelVals" = 'misinformation'
 	and "comment" is null;
 ```
+
+### ${\color{red}Automated}$ ${\color{red}Reporters}$
+List of accounts responsible for automated events.  
+```
+select
+	distinct("createdBy")
+from
+	moderation_event me
+where
+	me."comment" like '%firehose_client%'
+	or me."comment" like '%db_crawler%';
+```
