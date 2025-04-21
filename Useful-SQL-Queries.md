@@ -87,8 +87,8 @@ select count(*), DATE_TRUNC('day', cast("createdAt" as timestamp)) from moderati
 ```
 
 ### ${\color{red}Labels}$ ${\color{red}on}$ ${\color{red}Accounts}$
-List of accounts with a particular label.
-Add `like` clause to find any match for a single label
+List of accounts with a particular label.  
+Add `like` clause to find any match for a single label.
 ```
 select
 	distinct("subjectDid")
