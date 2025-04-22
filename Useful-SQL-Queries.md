@@ -127,3 +127,28 @@ where
 	and me."comment" not like '%db_crawler%'
 	and "action" = 'tools.ozone.moderation.defs#modEventReport';
 ```
+
+### ${\color{red}Manually}$ ${\color{red}Reported} ${\color{red}most} ${\color{red}outstanding}$
+List of most-reported accounts that have manual reports.  
+```
+select
+	"did",
+	count(*) as pending
+from
+	moderation_subject_status
+where
+	"reviewState" in ('tools.ozone.moderation.defs#reviewOpen', 'tools.ozone.moderation.defs#reviewEscalated')
+	and "did" in (
+	select
+		distinct("subjectDid")
+	from
+		moderation_event me
+	where
+		me."comment" not like '%firehose_client%'
+		and me."comment" not like '%db_crawler%'
+		and "action" = 'tools.ozone.moderation.defs#modEventReport')
+group by
+	"did"
+order by
+	pending desc;
+```
