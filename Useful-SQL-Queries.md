@@ -129,7 +129,7 @@ where
 ```
 
 ### ${\color{red}Manually}$ ${\color{red}Reported} ${\color{red}most} ${\color{red}outstanding}$
-List of most-reported accounts that have manual reports.  
+List of accounts with manual reports that have the most open reports.  
 ```
 select
 	"did",
