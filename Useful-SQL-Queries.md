@@ -103,13 +103,27 @@ where
 ```
 
 ### ${\color{red}Automated}$ ${\color{red}Reporters}$
-List of accounts responsible for automated events.  
+List of accounts responsible for automated reports.  
 ```
 select
 	distinct("createdBy")
 from
 	moderation_event me
 where
-	me."comment" like '%firehose_client%'
-	or me."comment" like '%db_crawler%';
+	(me."comment" like '%firehose_client%'
+		or me."comment" like '%db_crawler%')
+	and "action" = 'tools.ozone.moderation.defs#modEventReport';
+```
+
+### ${\color{red}Manual}$ ${\color{red}Reporters}$
+List of accounts responsible for manual reports.  
+```
+select
+	distinct("createdBy")
+from
+	moderation_event me
+where
+	me."comment" not like '%firehose_client%'
+	and me."comment" not like '%db_crawler%'
+	and "action" = 'tools.ozone.moderation.defs#modEventReport';
 ```
