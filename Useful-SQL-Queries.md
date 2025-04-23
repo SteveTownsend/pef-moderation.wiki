@@ -157,7 +157,7 @@ order by
 Accounts with the most manual reports
 ```
 select
-	distinct(me."subjectDid"),
+	me."subjectDid",
 	count(*) as manual
 from
 	moderation_event me
