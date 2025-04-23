@@ -128,7 +128,7 @@ where
 	and "action" = 'tools.ozone.moderation.defs#modEventReport';
 ```
 
-### ${\color{red}Manually}$ ${\color{red}Reported} ${\color{red}most} ${\color{red}outstanding}$
+### ${\color{red}Manually} ${\color{red}Reported} ${\color{red}most} ${\color{red}outstanding}$
 List of accounts with manual reports that have the most open reports.  
 ```
 select
