@@ -129,7 +129,7 @@ where
 ```
 
 ### ${\color{red}Manually}$ ${\color{red}Reported}$ ${\color{red}most}$ ${\color{red}outstanding}$
-List of accounts with manual reports that have the most open reports.  
+List of accounts with at least one manual reports that have the most total reports open.  
 ```
 select
 	"did",
@@ -154,6 +154,7 @@ order by
 ```
 
 ### ${\color{red}Most}$ ${\color{red}Manual}$ ${\color{red}Reports}$
+Accounts with the most manual reports
 ```
 select
 	distinct(me."subjectDid"),
