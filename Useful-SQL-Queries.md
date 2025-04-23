@@ -152,3 +152,20 @@ group by
 order by
 	pending desc;
 ```
+
+### ${\color{red}Most}$ ${\Manual}$ ${\color{red}Reports}$
+```
+select
+	distinct(me."subjectDid"),
+	count(*) as manual
+from
+	moderation_event me
+where
+		me."comment" not like '%firehose_client%'
+	and me."comment" not like '%db_crawler%'
+	and "action" = 'tools.ozone.moderation.defs#modEventReport'
+group by
+	me."subjectDid"
+order by
+	manual desc;
+```
