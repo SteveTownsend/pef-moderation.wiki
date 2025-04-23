@@ -153,7 +153,7 @@ order by
 	pending desc;
 ```
 
-### ${\color{red}Most}$ ${\Manual}$ ${\color{red}Reports}$
+### ${\color{red}Most}$ ${\color{red}Manual}$ ${\color{red}Reports}$
 ```
 select
 	distinct(me."subjectDid"),
