@@ -157,16 +157,19 @@ order by
 Accounts with the most manual reports
 ```
 select
-	me."subjectDid",
+	mev."subjectDid",
 	count(*) as manual
 from
-	moderation_event me
+	moderation_event mev, moderation_subject_status mss 
 where
-		me."comment" not like '%firehose_client%'
-	and me."comment" not like '%db_crawler%'
+		mev."comment" not like '%firehose_client%'
+	and mev."comment" not like '%db_crawler%'
 	and "action" = 'tools.ozone.moderation.defs#modEventReport'
+	and mss.did = mev."subjectDid"
+	and mev."subjectUri" = CONCAT('at://', mss.did, '/', mss."recordPath")
+	and mss."reviewState" = 'tools.ozone.moderation.defs#reviewOpen'
 group by
-	me."subjectDid"
+	mev."subjectDid"
 order by
 	manual desc;
 ```
