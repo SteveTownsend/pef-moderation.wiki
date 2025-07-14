@@ -42,8 +42,13 @@ Serial posters of violating content will eventually collect an account label.
 No. Al Jazeera is Gulf petrostate 60/40 disinformation. The label warns unwary readers to think twice  
 before amplifying a particular report. Is this really factual, or subtly slanted to trigger a response?  
 Prefer alternate sources.
-60/40 actors commingle factual content to build credibility with overt anti-democratic and antisemitic  
-content. Topic is covered in more detail on moderation service public timeline.
+Petrostate funded 60/40 actors commingle factual content to build credibility with overt anti-democratic  
+and antisemitic content. Topic is covered in more detail on moderation service public timeline.
+Other examples:
+* Visegrad24, linked to MAGA fascist Jack Posobiec, also alleged to run the fascist _EndWokeness_ X account
+* Radio Genoa, run by a Cambodian ex-pat to foment anti-immigrant hate in the EU
+It's a cliche, but before you repost this stuff, consider _cui bono?_ russia's weaponization of refugee flows  
+from African countries where PMC Wagner operates is well-documented. The goal is to destroy the EU.
 
 ### Wow you labeled (for example) NY Times disinfo, seems extreme?
 
