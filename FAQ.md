@@ -102,6 +102,6 @@ The service labels anti-Arab hate as well as antisemitic hate.
 On Bluesky, the latter just far outnumbers the former. If the resulting labels make you think the  
 service is biased, that's on you.
 We label "MAG\*t" and "libt\*rd" the same.  
-[Do you see how this works? Don't play the disinfo game by using either of these hateful slurs.]
+[Do you see how this works? Don't play the disinfo game by using either of these hateful slurs.]  
 All records are available for review on appeal or inquiry. SLA for provision: "as fast as I  
 can". Vague, but authentic.
