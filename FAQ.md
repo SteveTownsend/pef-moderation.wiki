@@ -1,0 +1,55 @@
+## July 14 2025
+
+### How does labeling work?
+
+A Linux-hosted C++ program built from this repository monitors all traffic on the [Firehose](https://docs.bsky.app/docs/advanced-guides/firehose).
+The moderation system comprises two home-brew servers running the firehose-client and near-realtime log shipping, and two Digital Ocean VPSs running less time-critical and resource-intensive components - Bluesky's Ozone, Grafana, Loki, Prometheus.
+Labeling decisions are made using a conservative mix of high-probability auto-labeling - off-site links, some slurs - and two-level string match auto-reporting, human-reviewed as time permits. SQL queries are used to find repeat offenders. The string matching rules are now numerically indexed to assist with the paper trail and searching, and are published in this repo at irregular intervals.
+No AI is used at this time, though full-text comprehension may be added in the future to further automate identification of violating content.
+No AI-driven auto-labeling will be implemented, ever.
+
+### I got a label, how do I appeal?
+Use the Appeal workflow in the app or website
+Email admin@pef-moderation.org including the account handle and preferably a brief comment to make appeal review smoother. All labeling history is recorded and accessible in realtime but context helps.
+DM or mention the moderation service account on the app or website. In this case, appeal will be processed in the same venue. For confidentiality, use another venue.
+As a one-person operation, the best SLA I can offer is "as soon as I get to it". Rarely more than a couple of days for appeals to sit unanswered.
+
+### Why is my post about MAGA labeled abusive?
+
+Some slurs are auto-labeled, the most frequent being _MAG*t_, which dehumanizes trump supporters.  
+Dehumanization of a class is a pillar of genocide-enabling disinformation. Stop doing it, and gthe labels will stop. 
+Only serially abusive posters get an account-level label.  
+
+### My post got labeled even though I linked to a good account on Telegram/X/FB/..., can I appeal?
+
+Rarely. Link labels are automated and reflect moderation service POV on the site or platform. Some cases of overly-proscriptive early site taxonomization has been relaxed.
+In the case of X and Telegram, arguments have been made that there is good reason for some users to remain active. In-scope platforms are still toxic, so every link gets a label.
+
+### My post linking interesting news from Al Jazeera got labeled _disinfo-link_, can I appeal?
+
+No. Al Jazeera is Gulf petrostate 60/40 disinformation. The label warns unwary readers to think twice before amplifying a particular report.  
+60/40 actors commingle factual content to build credibility with overt anti-democratic and antisemitic content. Topic is covered in more detail on moderation service public timeline.
+
+### Wow you labeled (for example) NY Times disinfo, seems extreme?
+
+Desperate times, desperate measures.
+Sane-washing MAGA fascism as though the MAGA GOP is just another political party is deliberate disinformation given the resources to hand at NYT and other US MSM outlets who are doing this. See 60/40 disinfo dissemination above. These labels indicate a subjective _caveat lector_ from this service, while a _disinfo_ label on _russia Today_'s account is simply factual.
+
+### What are future plans for the service?
+
+**Continue to refine the matching rules.**
+Simple string matching on a large dataset is pretty effective. Keep up with tropes and off-site producers.
+
+**Near-realtime moderation of toxic content per-post, and repeat offenders at the account level**
+Disinfo and misinfo rely on virality and repetition to survive.
+Existing platform moderation approaches fail (by design) according to Einstein's definition of insanity. Bluesky's labeling approach is different.
+Community Notes are too slow and requires a volunteer labor force whose time is better spent on other things. Platform moderation usually tries to serves too many competing interests and should focus on strict legality in target markets - remove/suspend CSAM, conform to DSA, obey authoritarian edicts with minimal impact on out-of-scope users, etc.
+Evangelize community labelers to flag toxic but legal content. Recognize that 'toxic' is subjective. Labels forewarn community members - in this case, anybody choosing to subscribe to the labeler - of content they are likely to want to avoid.
+
+**Faster labeling, with the same error rate**
+Early results were a mixed bag to say the least. Labeling errors cause frustration and loss of trust.
+Current appeal and observed error rate is manageable. Keep the equilibrium, while reducing latency between content publication and label application.
+
+**Graph introspection**
+tbh no idea how this would work or the use cases. Build it and ideas will come, maybe. Existing code tracks LRU caches of "frequently-active" accounts and posts. Externalize and enrich this skeleton on a GraphQL-compliant DB, probably neo4j.
+Do we need a graph of all activity over time? Probably not. Things got a lot more interesting in late 2024. Current code records latest firehose sequence number every hour, we can pick a start point based on that.
