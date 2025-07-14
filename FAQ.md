@@ -30,8 +30,8 @@ Only serially abusive posters get an account-level label.
 
 ### My post got labeled even though I linked to a good account on Telegram/X/FB/..., can I appeal?
 
-Rarely. Link labels are automated and reflect moderation service POV on the site or platform. Some cases  
-of overly-proscriptive early site taxonomization has been relaxed.  
+Rarely. Link labels are automated and reflect moderation service POV on the site or platform. Some  
+overly-proscriptive site taxonomization from the early days has been relaxed.  
 Especially in the case of X and Telegram, arguments have been made that there is good reason for some users  
 to remain active. These platforms are still toxic, so every link gets a label. This does not stigmatize  
 the poster.  
@@ -68,13 +68,25 @@ Simple string matching on a large dataset is pretty effective. Keep up with trop
 
 **Near-realtime moderation of toxic content per-post, and repeat offenders at the account level**
 Disinfo and misinfo rely on virality and repetition to survive.
-Existing platform moderation approaches fail (by design) according to Einstein's definition of insanity. Bluesky's labeling approach is different.
-Community Notes are too slow and requires a volunteer labor force whose time is better spent on other things. Platform moderation usually tries to serves too many competing interests and should focus on strict legality in target markets - remove/suspend CSAM, conform to DSA, obey authoritarian edicts with minimal impact on out-of-scope users, etc.
-Evangelize community labelers to flag toxic but legal content. Recognize that 'toxic' is subjective. Labels forewarn community members - in this case, anybody choosing to subscribe to the labeler - of content they are likely to want to avoid.
+Existing platform moderation approaches fail (by design) according to Einstein's definition of  
+insanity. Bluesky's labeling approach is different.  
+Community Notes are too slow and wastes the time of a volunteer labor force with far better things to do.  
+Platform moderation usually tries to serves too many competing interests and should focus on strict  
+legality in target markets - remove/suspend CSAM, conform to DSA, obey authoritarian edicts with minimal  
+impact on out-of-scope users, etc. Moderation by virtue signaling to any given section of the user base  
+is a fool's errand. Help each community build their own moderation service to do that. Provides advanced  
+tools and tips. Evangelize community labelers to flag toxic but legal content. Recognize that 'toxic' is  
+subjective. Labels forewarn community members - in this case, anybody choosing to subscribe to a  
+labeler - of content they are likely to want to avoid.
+[The flaw in this plan is that the majority of users view moderation as a fire-and-forget mechanism  
+to asynchronously delete content they don't like, and get cross when it "does not work". Education is key.  
+Platform moderation team keeps you legal  
+Platform Engineering team provides tooling for you to self-police toxic but legal content.]
 
 **Faster labeling, with the same error rate**
 Early results were a mixed bag to say the least. Labeling errors cause frustration and loss of trust.
-Current appeal and observed error rate is manageable. Keep the equilibrium, while reducing latency between content publication and label application.
+Current appeal and observed error rate is manageable. Keep the equilibrium, while reducing latency  
+between content publication and label application.
 
 **Graph introspection**
 tbh no idea how this would work or the use cases. Build it and ideas will come, maybe. Existing  
