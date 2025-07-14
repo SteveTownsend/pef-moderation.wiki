@@ -63,10 +63,11 @@ Virality != Success: users should go back to X if they miss the dopamine-addict 
 
 ### What are future plans for the service?
 
-**Continue to refine the matching rules.**  
-Simple string matching on a large dataset is pretty effective. Keep up with tropes and off-site producers.
+_**Continue to refine matching rules.**_   
+Simple string matching on a large dataset is pretty effective.  
+Keep up with new/missed tropes and off-site producers.
 
-**Near-realtime moderation of toxic content per-post, and repeat offenders at the account level**  
+_**Near-realtime moderation of toxic content per-post, and repeat offenders at the account level**_   
 Disinfo and misinfo rely on virality and repetition to survive.
 Existing platform moderation approaches fail (by design) according to Einstein's definition of  
 insanity. Bluesky's labeling approach is different.  
@@ -83,12 +84,12 @@ to asynchronously delete content they don't like, and get cross when it "does no
 Platform moderation team keeps you legal  
 Platform Engineering team provides tooling for you to self-police toxic but legal content.]
 
-**Faster labeling, with the same error rate**  
+_**Faster labeling, with the same error rate**_  
 Early results were a mixed bag to say the least. Labeling errors cause frustration and loss of trust.
 Current appeal and observed error rate is manageable. Keep the equilibrium, while reducing latency  
 between content publication and label application.
 
-**Graph introspection**  
+_**Graph introspection**_  
 tbh no idea how this would work or the use cases. Build it and ideas will come, maybe. Existing  
 code tracks LRU caches of "frequently-active" accounts and posts. Externalize and enrich this  
 skeleton on a GraphQL-compliant DB, probably neo4j.  
@@ -96,7 +97,7 @@ Do we need a graph of all activity over time? Probably not. Things got a lot mor
 late 2024. Current code records latest firehose sequence number every hour, we can pick a start  
 point based on that.
 
-**Stay transparent and impartial**  
+_**Stay transparent and impartial**_  +
 The service labels anti-Arab hate as well as antisemitic hate.  
 On Bluesky, the latter just far outnumbers the former. If the resulting labels make you think the  
 service is biased, that's on you.
