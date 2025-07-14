@@ -97,7 +97,7 @@ Do we need a graph of all activity over time? Probably not. Things got a lot mor
 late 2024. Current code records latest firehose sequence number every hour, we can pick a start  
 point based on that.
 
-_**Stay transparent and impartial**_  +
+_**Stay transparent and impartial**_  
 The service labels anti-Arab hate as well as antisemitic hate.  
 On Bluesky, the latter just far outnumbers the former. If the resulting labels make you think the  
 service is biased, that's on you.
