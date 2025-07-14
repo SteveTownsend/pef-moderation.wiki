@@ -15,9 +15,9 @@ identification of violating content.
 No AI-driven auto-labeling will be implemented, ever.
 
 ### I got a label, how do I appeal?
-Use the Appeal workflow in the app or website
-Email admin@pef-moderation.org including the account handle and preferably a brief comment to make appeal review smoother. All labeling history is recorded and accessible in realtime but context helps.
-DM or mention the moderation service account on the app or website. In this case, appeal will be processed in the same venue. For confidentiality, use another venue.
+1. Use the Appeal workflow in the app or website
+1. Email admin@pef-moderation.org including the account handle and preferably a brief comment to make appeal review smoother. All labeling history is recorded and accessible in realtime but context helps.
+1. DM or mention the moderation service account on the app or website. In this case, appeal will be processed in the same venue. For confidentiality, use another venue.
 As a one-person operation, the best SLA I can offer is "as soon as I get to it". Rarely more than a couple of days for appeals to sit unanswered.
 
 ### Why is my post about MAGA labeled abusive?
