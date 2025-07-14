@@ -3,10 +3,15 @@
 ### How does labeling work?
 
 A Linux-hosted C++ program built from this repository monitors all traffic on the [Firehose](https://docs.bsky.app/docs/advanced-guides/firehose).  
-The moderation system comprises two home-brew servers running the firehose-client and near-realtime log shipping, and two Digital Ocean VPSs  
-running less time-critical and resource-intensive components - Bluesky's Ozone, Grafana, Loki, Prometheus.  
-Labeling decisions are made using a conservative mix of high-probability auto-labeling - off-site links, some slurs - and two-level string match auto-reporting, human-reviewed as time permits. SQL queries are used to find repeat offenders. The string matching rules are now numerically indexed to assist with the paper trail and searching, and are published in this repo at irregular intervals.
-No AI is used at this time, though full-text comprehension may be added in the future to further automate identification of violating content.
+The moderation system comprises two home-brew servers running the firehose-client and near-realtime log shipping,  
+and two Digital Ocean VPSs running less time-critical and resource-intensive components - Bluesky's Ozone,  
+Grafana, Loki, Prometheus.  
+Labeling decisions are made using a conservative mix of high-probability auto-labeling - off-site links,  
+some slurs - and two-level string match auto-reporting, human-reviewed as time permits. SQL queries are used  
+to find repeat offenders. The string matching rules are now numerically indexed to assist with the paper  
+trail and searching, and are published in this repo at irregular intervals.  
+No AI is used at this time, though full-text comprehension may be added in the future to further automate  
+identification of violating content.
 No AI-driven auto-labeling will be implemented, ever.
 
 ### I got a label, how do I appeal?
