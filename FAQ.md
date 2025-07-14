@@ -14,6 +14,10 @@ No AI is used at this time, though full-text comprehension may be added in the f
 identification of violating content.
 No AI-driven auto-labeling will be implemented, ever.
 
+### You're doing this all wrong, why are you not doing <my-cannot-miss-idea>?  
+
+Issues on this repo are public domain. Public mentions or DMs also work.
+
 ### I got a label, how do I appeal?
 1. Use the Appeal workflow in the app or website
 1. Email admin@pef-moderation.org including the account handle and preferably a brief comment to make appeal review smoother. All labeling history is recorded and accessible near-realtime, but context helps.
@@ -41,10 +45,10 @@ Serial posters of violating content will eventually collect an account label.
 
 No. Al Jazeera is Gulf petrostate 60/40 disinformation. The label warns unwary readers to think twice  
 before amplifying a particular report. Is this really factual, or subtly slanted to trigger a response?  
-Prefer alternate sources.
+Prefer alternate sources.  
 Petrostate funded 60/40 actors commingle factual content to build credibility with overt anti-democratic  
-and antisemitic content. Topic is covered in more detail on moderation service public timeline.
-Other examples:
+and antisemitic content. Topic is covered in more detail on moderation service public timeline.  
+Other examples:  
 * Visegrad24, linked to MAGA fascist Jack Posobiec, also alleged to run the fascist _EndWokeness_ X account
 * Radio Genoa, run by a Cambodian ex-pat to foment anti-immigrant hate in the EU
 It's a cliche, but before you repost this stuff, consider _cui bono?_ russia's weaponization of refugee flows  
@@ -52,14 +56,16 @@ from African countries where PMC Wagner operates is well-documented. The goal is
 
 ### Wow you labeled (for example) NY Times disinfo, seems extreme?
 
-Desperate times, desperate measures. As a NY blow-inm it disappoints me tremendously that it comes to this.  
+Desperate times, desperate measures. As a NY blow-in it disappoints me tremendously that it has come  
+to this.  
 Sane-washing MAGA fascism as though the MAGA GOP is just another political party is deliberate  
-disinformation, given the resources to hand at NYT and other US MSM outlets who are doing this.  
+disinformation, given the resources to hand at NYT and other US MSM outlets who are doing this.   
 See 60/40 disinfo dissemination above.  
-These labels indicate a subjective _caveat lector_ from this service, while a _disinfo_ label on _russia Today_'s  
-account is simply factual. This places the onus on readers to do their own filtering and not just trigger-amplify  
-these _mixed-bag_ sources.
-Virality != Success: users should go back to X if they miss the dopamine-addict hit of its inauthentic virality.
+These labels indicate a subjective _caveat lector_ from this service, while a _disinfo_ label on   
+_russia Today_'s account is simply factual. This places the onus on readers to do their own  
+filtering and not just trigger-amplify these _mixed-bag_ sources.  
+Virality Is Not Success: users should go back to X if they miss the dopamine-addict hit of its  
+inauthentic virality.
 
 ### What are future plans for the service?
 
