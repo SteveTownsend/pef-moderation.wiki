@@ -26,7 +26,7 @@ Count of each action performed
 select count(*), action from moderation_event group by action;
 ```
 
-### ${\color{green}Action}$ ${\color{green}Active\ Reports\ By \Date}$
+### ${\color{green}Active\ Reports\ By\ Date}$
 Most recent first  
 ```
 select
