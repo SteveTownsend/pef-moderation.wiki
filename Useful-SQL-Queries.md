@@ -26,6 +26,22 @@ Count of each action performed
 select count(*), action from moderation_event group by action;
 ```
 
+### ${\color{green}Action}$ ${\color{green}Active Reports By Date}$
+Most recent first  
+```
+select
+	To_date(substring("createdAt", 1, 10), 'YYYY-MM-DD') as report_date,
+	count(*) as reports
+from
+	moderation_subject_status
+where
+	"reviewState" = 'tools.ozone.moderation.defs#reviewOpen'
+group by
+	To_date(substring("createdAt", 1, 10), 'YYYY-MM-DD')
+order by
+	report_date desc;
+```
+
 ### ${\color{red}Most}$ ${\color{red}reported}$
 Accounts with most reports
 ```
